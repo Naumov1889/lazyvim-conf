@@ -2,7 +2,7 @@ return {
   -- add colorscheme
   "catppuccin/nvim",
   lazy = true,
-  name = "catppuccin-latte",
+  name = "catppuccin-mocha",
   opts = {
     integrations = {
       aerial = true,
@@ -59,7 +59,7 @@ return {
   {
     "LazyVim/LazyVim",
     opts = {
-      colorscheme = "catppuccin-latte",
+      colorscheme = "catppuccin-mocha",
     },
   },
 }
